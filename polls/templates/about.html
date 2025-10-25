@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About SportsFP</title>
+    <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.ico' %}">
+    <style>
+        /* About Page Styles - Blue Theme */
+        .about-hero {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>') repeat;
+            opacity: 0.3;
+            animation: grain-move 20s linear infinite;
+        }
+
+        @keyframes grain-move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(10px, 10px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fade-in 1s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.3s;
+            animation: slide-up 1s ease-out;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .about-section {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .about-section:nth-child(even) {
+            background: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .section-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-content h2 {
+            font-size: 2.5rem;
+            color: #007bff;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .section-content h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #007bff;
+            margin: 1rem auto;
+            border-radius: 2px;
+            animation: expand 0.5s ease-out;
+        }
+
+        @keyframes expand {
+            from { width: 0; }
+            to { width: 50px; }
+        }
+
+        .section-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+
+        /* Steps Grid */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .step {
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 123, 255, 0.2);
+        }
+
+        .step-icon {
+            width: 50px;
+            height: 50px;
+            background: #007bff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .step h3 {
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+
+        /* Predictions Table */
+        .predictions-table {
+            overflow-x: auto;
+            margin: 2rem 0;
+            animation: slide-up 0.8s ease-out;
+        }
+
+        .predictions-table table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .predictions-table th,
+        .predictions-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .predictions-table th {
+            background: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+
+        .predictions-table tr:hover {
+            background: #f8f9fa;
+            transform: scale(1.01);
+            transition: all 0.3s;
+        }
+
+        .guide-note {
+            font-style: italic;
+            color: #007bff;
+            background: #e7f3ff;
+            padding: 1rem;
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+
+        /* Contact Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .contact-item h3 {
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .contact-form button {
+            padding: 0.75rem;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #0056b3;
+        }
+
+        /* Animations */
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slide-up {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade-in {
+            animation: fade-in 1s ease-out;
+        }
+
+        .animate-slide-up {
+            animation: slide-up 1s ease-out;
+        }
+
+        .animate-fade-in-delay-1 { animation-delay: 0.2s; }
+        .animate-fade-in-delay-2 { animation-delay: 0.4s; }
+        .animate-fade-in-delay-3 { animation-delay: 0.6s; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.2rem; }
+            .hero-subtitle { font-size: 1.2rem; }
+            .back-button { padding: 0.6rem 1.2rem; font-size: 0.95rem; }
+            .section-content h2 { font-size: 2rem; }
+            .steps-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .predictions-table { font-size: 0.9rem; }
+            .predictions-table th, .predictions-table td { padding: 0.75rem; }
+        }
+
+        @media (max-width: 480px) {
+            .about-section { padding: 2rem 0; }
+            .hero-title { font-size: 1.8rem; }
+            .back-button { width: 100%; max-width: 200px; }
+            .step, .contact-item { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="about-hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Welcome to SportsFP</h1>
+            <p class="hero-subtitle animate-slide-up">Your Ultimate Platform for Fan-Driven Sports Predictions</p>
+            <a href="{% url 'landing' %}" class="{% if request.resolver_match.url_name == 'landing' %}active{% endif %} back-button">Home</a>
+        </div>
+    </div>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="section-content animate-fade-in">
+                <h2>What is SportsFP?</h2>
+                <p>SportsFP is a vibrant community hub dedicated to sports enthusiasts worldwide. We focus on major sports like football (soccer), basketball, racing, and more—covering leagues such as the English Premier League (EPL), LaLiga, Bundesliga, NBA, and beyond. Here, fans don't just watch; they participate! Dive into upcoming matches, cast your vote on predictions, and see how the crowd's wisdom stacks up against the pros.</p>
+                <p>Whether you're a die-hard football fan predicting the next UCL thriller or a basketball aficionado calling the score in an NBA showdown, SportsFP empowers you to voice your expertise. Join thousands of users, vote on outcomes, and track the pulse of the fanbase in real-time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section how-it-works">
+        <div class="container">
+            <div class="section-content animate-slide-up">
+                <h2>How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step animate-fade-in-delay-1">
+                        <div class="step-icon">1</div>
+                        <h3>Browse Matches</h3>
+                        <p>Explore upcoming games across your favorite sports, filtered by league, country, or type.</p>
+                    </div>
+                    <div class="step animate-fade-in-delay-2">
+                        <div class="step-icon">2</div>
+                        <h3>Vote on Predictions</h3>
+                        <p>Choose from standard prediction options (like 1, X, 2) and like your fellow fans' picks to boost the crowd consensus.</p>
+                    </div>
+                    <div class="step animate-fade-in-delay-3">
+                        <div class="step-icon">3</div>
+                        <h3>Track & Engage</h3>
+                        <p>Watch live results, see prediction accuracy, and climb leaderboards based on your voting history.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section predictions-guide">
+        <div class="container">
+            <div class="section-content animate-slide-up">
+                <h2>Understanding Prediction Signs</h2>
+                <p>Our predictions use standard betting-style notations to keep things simple and universal. Vote on what you think will happen in each match!</p>
+                <div class="predictions-table animate-fade-in">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Sign</th>
+                                <th>Meaning</th>
+                                <!-- <th>Example (Home vs Away)</th> -->
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Home Team Wins</td>
+                                <!-- <td>Manchester United wins against Liverpool</td> -->
+                            </tr>
+                            <tr>
+                                <td>X</td>
+                                <td>Draw</td>
+                                <!-- <td>Barcelona draws with Real Madrid</td> -->
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Away Team Wins</td>
+                                <!-- <td>Lakers lose to Warriors (away win)</td> -->
+                            </tr>
+                            <tr>
+                                <td>1X</td>
+                                <td>Home Wins or Draw</td>
+                                <!-- <td>Team A doesn't lose at home</td> -->
+                            </tr>
+                            <tr>
+                                <td>X2</td>
+                                <td>Draw or Away Wins</td>
+                                <!-- <td>Team B doesn't lose away</td> -->
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>Home or Away Wins (No Draw)</td>
+                                <!-- <td>A decisive result, no tie</td> -->
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="guide-note">Pro Tip: The more votes a prediction gets, the higher it ranks—see the crowd's favorites and join the conversation!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section contact">
+        <div class="container">
+            <div class="section-content animate-slide-up">
+                <h2>Get in Touch</h2>
+                <p>Have questions, feedback, or a feature request? We're all ears! Reach out to our team for support or partnerships.</p>
+                <div class="contact-grid">
+                    <div class="contact-item animate-fade-in-delay-1">
+                        <h3>Email</h3>
+                        <p><a href="mailto:support@sportsfp.com">support@sportsfp.com</a></p>
+                    </div>
+                    <!-- <div class="contact-item animate-fade-in-delay-2">
+                        <h3>Twitter/X</h3>
+                        <p><a href="https://x.com/sportsfp">@sportsfp</a></p>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Simple Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-fade-in, .animate-slide-up').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

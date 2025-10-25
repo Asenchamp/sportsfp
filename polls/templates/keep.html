@@ -1,0 +1,94 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <!-- SEO Meta Tags -->
+    <title>
+        {% block title %}
+            {% if match_slug and matches %}
+                Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP SPORTS FANS PREDICTIONS
+            {% elif sport_filter %}
+                {{ sport_filter }} Match Predictions & Likes | SportsFP SPORTS FANS PREDICTIONS
+            {% elif request.resolver_match.url_name == 'analytics' %}
+                Sports Match Prediction Analytics | SportsFP SPORTS FANS PREDICTIONS
+            {% else %}
+                Sports Match Predictions & Likes | SportsFP SPORTS FANS PREDICTIONS
+            {% endif %}
+        {% endblock %}
+    </title>
+    <meta name="description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions. Join fans voting on {{ sport_filter|default:'sports' }} matches at SportsFP SPORTS FANS PREDICTIONS!{% elif sport_filter %}Predict and like {{ sport_filter }} match outcomes like Premier League, NBA, MLB at SportsFP SPORTS FANS PREDICTIONS!{% else %}Predict and like sports match outcomes at SportsFP SPORTS FANS PREDICTIONS. Vote on football, basketball, MLB games!{% endif %}">
+    <meta name="keywords" content="{% if match_slug and matches %}{{ matches.0.home_team_name }}, {{ matches.0.away_team_name }}, {{ sport_filter|default:'sports' }} predictions, match likes{% elif sport_filter %}{{ sport_filter }} predictions, {{ sport_filter }} match likes, Premier League, NBA, MLB{% else %}sports predictions, football match likes, NBA game likes, MLB outcomes, SportsFP SPORTS FANS PREDICTIONS{% endif %}">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="SportsFP SPORTS FANS PREDICTIONS">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="{% block og_title %}{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP SPORTS FANS PREDICTIONS{% else %}SportsFP SPORTS FANS PREDICTIONS: Predict & Like Match Outcomes{% endif %}{% endblock %}">
+    <meta property="og:description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions at SportsFP SPORTS FANS PREDICTIONS!{% else %}Join fans to like and predict football, basketball, MLB match outcomes at SportsFP SPORTS FANS PREDICTIONS!{% endif %}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{% if match_slug and matches %}{% url 'match_detail' sport=sport_filter match_slug=match_slug %}{% else %}{{ request.build_absolute_uri }}{% endif %}">
+    <meta property="og:image" content="{% static 'images/SportsFP SPORTS FANS PREDICTIONS-logo.jpg' %}">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@YourTwitterHandle">  <!-- Replace with your X handle, e.g., @SportsFP SPORTS FANS PREDICTIONS -->
+    <meta name="twitter:title" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP SPORTS FANS PREDICTIONS{% elif sport_filter %}{{ sport_filter }} Match Predictions & Likes | SportsFP SPORTS FANS PREDICTIONS{% else %}Sports Match Predictions & Likes | SportsFP SPORTS FANS PREDICTIONS{% endif %}">
+    <meta name="twitter:description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions. Join fans voting on {{ sport_filter|default:'sports' }} matches!{% elif sport_filter %}Predict and like {{ sport_filter }} match outcomes like Premier League, NBA, MLB!{% else %}Predict and like sports match outcomes. Vote on football, basketball, MLB games!{% endif %}">
+    <meta name="twitter:image" content="{% static 'images/SportsFP SPORTS FANS PREDICTIONS-logo.jpg' %}">  <!-- Use a sports-themed image, e.g., match preview thumbnail -->
+
+    <link rel="canonical" href="{% if match_slug and matches %}{% url 'landing-d' sport=sport_filter match_slug=match_slug %}{% elif sport_filter %}{{ request.build_absolute_uri }}{% else %}{{ request.build_absolute_uri }}{% endif %}">
+
+    <link rel="amphtml" href="{{ request.build_absolute_uri }}amp/">  <!-- Point to AMP version of page -->
+
+    <!-- Schema Markup -->
+    {% if match_slug and matches %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SportsEvent",
+        "name": "{{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }}",
+        "startDate": "{{ matches.0.match_day_time|date:'c' }}",
+        "location": {
+            "@type": "Place",
+            "name": "{{ matches.0.venue|default:'Unknown Venue' }}"
+        },
+        "description": "Like and predict {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} outcomes on SportsFP SPORTS FANS PREDICTIONS. Join fans voting now!",
+        "url": "{% url 'match_detail' sport=sport_filter match_slug=match_slug %}"
+    }
+    </script>
+    {% elif sport_filter %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "{{ sport_filter }} Match Predictions & Likes",
+        "description": "Predict and like {{ sport_filter }} match outcomes like Premier League, NBA, MLB at SportsFP SPORTS FANS PREDICTIONS!",
+        "url": "{{ request.build_absolute_uri }}"
+    }
+    </script>
+    {% else %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "SportsFP SPORTS FANS PREDICTIONS",
+        "description": "Predict and like sports match outcomes. Vote on football, NBA, MLB games at SportsFP SPORTS FANS PREDICTIONS!",
+        "url": "{{ request.build_absolute_uri }}"
+    }
+    </script>
+    {% endif %}
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "url": "{{ request.build_absolute_uri }}",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "{{ request.build_absolute_uri }}?sport_filter={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>

@@ -1,0 +1,632 @@
+[
+    {
+        "home_team_name": "Atalanta",
+        "away_team_name": "Club Brugge KV",
+        "match_day_time": "30.09. 19:45"
+    },
+    {
+        "home_team_name": "Kairat Almaty",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "30.09. 19:45"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Eintracht Frankfurt",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Bodo/Glimt",
+        "away_team_name": "Tottenham",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Benfica",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Galatasaray",
+        "away_team_name": "Liverpool",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Inter",
+        "away_team_name": "Slavia Prague",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Marseille",
+        "away_team_name": "Ajax",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Pafos",
+        "away_team_name": "Bayern Munich",
+        "match_day_time": "30.09. 22:00"
+    },
+    {
+        "home_team_name": "Qarabag",
+        "away_team_name": "FC Copenhagen",
+        "match_day_time": "01.10. 19:45"
+    },
+    {
+        "home_team_name": "Royale Union SG",
+        "away_team_name": "Newcastle",
+        "match_day_time": "01.10. 19:45"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Olympiacos Piraeus",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "PSG",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Bayer Leverkusen",
+        "away_team_name": "PSV",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Dortmund",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Monaco",
+        "away_team_name": "Manchester City",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Napoli",
+        "away_team_name": "Sporting CP",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Juventus",
+        "match_day_time": "01.10. 22:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Olympiacos Piraeus",
+        "match_day_time": "21.10. 19:45"
+    },
+    {
+        "home_team_name": "Kairat Almaty",
+        "away_team_name": "Pafos",
+        "match_day_time": "21.10. 19:45"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "Bayer Leverkusen",
+        "away_team_name": "PSG",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "FC Copenhagen",
+        "away_team_name": "Dortmund",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Benfica",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "PSV",
+        "away_team_name": "Napoli",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "Royale Union SG",
+        "away_team_name": "Inter",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Manchester City",
+        "match_day_time": "21.10. 22:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Qarabag",
+        "match_day_time": "22.10. 19:45"
+    },
+    {
+        "home_team_name": "Galatasaray",
+        "away_team_name": "Bodo/Glimt",
+        "match_day_time": "22.10. 19:45"
+    },
+    {
+        "home_team_name": "Atalanta",
+        "away_team_name": "Slavia Prague",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Bayern Munich",
+        "away_team_name": "Club Brugge KV",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Ajax",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Eintracht Frankfurt",
+        "away_team_name": "Liverpool",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Monaco",
+        "away_team_name": "Tottenham",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Juventus",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Sporting CP",
+        "away_team_name": "Marseille",
+        "match_day_time": "22.10. 22:00"
+    },
+    {
+        "home_team_name": "Napoli",
+        "away_team_name": "Eintracht Frankfurt",
+        "match_day_time": "04.11. 20:45"
+    },
+    {
+        "home_team_name": "Slavia Prague",
+        "away_team_name": "Arsenal",
+        "match_day_time": "04.11. 20:45"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Royale Union SG",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Bodo/Glimt",
+        "away_team_name": "Monaco",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Juventus",
+        "away_team_name": "Sporting CP",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Olympiacos Piraeus",
+        "away_team_name": "PSV",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "PSG",
+        "away_team_name": "Bayern Munich",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "FC Copenhagen",
+        "match_day_time": "04.11. 23:00"
+    },
+    {
+        "home_team_name": "Pafos",
+        "away_team_name": "Villarreal",
+        "match_day_time": "05.11. 20:45"
+    },
+    {
+        "home_team_name": "Qarabag",
+        "away_team_name": "Chelsea",
+        "match_day_time": "05.11. 20:45"
+    },
+    {
+        "home_team_name": "Ajax",
+        "away_team_name": "Galatasaray",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Benfica",
+        "away_team_name": "Bayer Leverkusen",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Club Brugge KV",
+        "away_team_name": "Barcelona",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Inter",
+        "away_team_name": "Kairat Almaty",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Dortmund",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Marseille",
+        "away_team_name": "Atalanta",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "05.11. 23:00"
+    },
+    {
+        "home_team_name": "Ajax",
+        "away_team_name": "Benfica",
+        "match_day_time": "25.11. 20:45"
+    },
+    {
+        "home_team_name": "Galatasaray",
+        "away_team_name": "Royale Union SG",
+        "match_day_time": "25.11. 20:45"
+    },
+    {
+        "home_team_name": "Bodo/Glimt",
+        "away_team_name": "Juventus",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Barcelona",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Dortmund",
+        "away_team_name": "Villarreal",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Bayer Leverkusen",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Marseille",
+        "away_team_name": "Newcastle",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Napoli",
+        "away_team_name": "Qarabag",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "Slavia Prague",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "25.11. 23:00"
+    },
+    {
+        "home_team_name": "FC Copenhagen",
+        "away_team_name": "Kairat Almaty",
+        "match_day_time": "26.11. 20:45"
+    },
+    {
+        "home_team_name": "Pafos",
+        "away_team_name": "Monaco",
+        "match_day_time": "26.11. 20:45"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Bayern Munich",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Inter",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Eintracht Frankfurt",
+        "away_team_name": "Atalanta",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "PSV",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Olympiacos Piraeus",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "PSG",
+        "away_team_name": "Tottenham",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Sporting CP",
+        "away_team_name": "Club Brugge KV",
+        "match_day_time": "26.11. 23:00"
+    },
+    {
+        "home_team_name": "Kairat Almaty",
+        "away_team_name": "Olympiacos Piraeus",
+        "match_day_time": "09.12. 18:30"
+    },
+    {
+        "home_team_name": "Bayern Munich",
+        "away_team_name": "Sporting CP",
+        "match_day_time": "09.12. 20:45"
+    },
+    {
+        "home_team_name": "Atalanta",
+        "away_team_name": "Chelsea",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Eintracht Frankfurt",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Inter",
+        "away_team_name": "Liverpool",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Monaco",
+        "away_team_name": "Galatasaray",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "PSV",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Royale Union SG",
+        "away_team_name": "Marseille",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Slavia Prague",
+        "match_day_time": "09.12. 23:00"
+    },
+    {
+        "home_team_name": "Qarabag",
+        "away_team_name": "Ajax",
+        "match_day_time": "10.12. 20:45"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "FC Copenhagen",
+        "match_day_time": "10.12. 20:45"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "PSG",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Bayer Leverkusen",
+        "away_team_name": "Newcastle",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Benfica",
+        "away_team_name": "Napoli",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Club Brugge KV",
+        "away_team_name": "Arsenal",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Dortmund",
+        "away_team_name": "Bodo/Glimt",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Juventus",
+        "away_team_name": "Pafos",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Manchester City",
+        "match_day_time": "10.12. 23:00"
+    },
+    {
+        "home_team_name": "Kairat Almaty",
+        "away_team_name": "Club Brugge KV",
+        "match_day_time": "20.01. 18:30"
+    },
+    {
+        "home_team_name": "Bodo/Glimt",
+        "away_team_name": "Manchester City",
+        "match_day_time": "20.01. 20:45"
+    },
+    {
+        "home_team_name": "FC Copenhagen",
+        "away_team_name": "Napoli",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Inter",
+        "away_team_name": "Arsenal",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Olympiacos Piraeus",
+        "away_team_name": "Bayer Leverkusen",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Monaco",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Sporting CP",
+        "away_team_name": "PSG",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Dortmund",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Ajax",
+        "match_day_time": "20.01. 23:00"
+    },
+    {
+        "home_team_name": "Galatasaray",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "21.01. 20:45"
+    },
+    {
+        "home_team_name": "Qarabag",
+        "away_team_name": "Eintracht Frankfurt",
+        "match_day_time": "21.01. 20:45"
+    },
+    {
+        "home_team_name": "Atalanta",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Bayern Munich",
+        "away_team_name": "Royale Union SG",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Pafos",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Juventus",
+        "away_team_name": "Benfica",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Marseille",
+        "away_team_name": "Liverpool",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "PSV",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Slavia Prague",
+        "away_team_name": "Barcelona",
+        "match_day_time": "21.01. 23:00"
+    },
+    {
+        "home_team_name": "Ajax",
+        "away_team_name": "Olympiacos Piraeus",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Kairat Almaty",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Sporting CP",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Bodo/Glimt",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "FC Copenhagen",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Bayer Leverkusen",
+        "away_team_name": "Villarreal",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Benfica",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Club Brugge KV",
+        "away_team_name": "Marseille",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Dortmund",
+        "away_team_name": "Inter",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Eintracht Frankfurt",
+        "away_team_name": "Tottenham",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Qarabag",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Galatasaray",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Monaco",
+        "away_team_name": "Juventus",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Napoli",
+        "away_team_name": "Chelsea",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Pafos",
+        "away_team_name": "Slavia Prague",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "PSG",
+        "away_team_name": "Newcastle",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "PSV",
+        "away_team_name": "Bayern Munich",
+        "match_day_time": "28.01. 23:00"
+    },
+    {
+        "home_team_name": "Royale Union SG",
+        "away_team_name": "Atalanta",
+        "match_day_time": "28.01. 23:00"
+    }
+]

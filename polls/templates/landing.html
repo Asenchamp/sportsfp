@@ -1,0 +1,355 @@
+{% load app_filters %}
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff"> <!-- Mobile browser theme, match your site color -->
+    <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.ico' %}">
+    <!-- SEO Meta Tags -->
+    <title>
+        {% block title %}
+            {% if match_slug and matches %}
+                Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP
+            {% elif sport_filter %}
+                {{ sport_filter }} Match Predictions | SportsFP
+            {% elif request.resolver_match.url_name == 'analytics' %}
+                Sports Analytics | SportsFP
+            {% else %}
+                Sports Predictions | SportsFP
+            {% endif %}
+        {% endblock %}
+    </title>
+    <meta name="description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions. Join fans voting at SportsFP!{% elif sport_filter %}Predict {{ sport_filter }} match outcomes like Premier League, NBA, MLB at SportsFP!{% else %}Predict and vote on sports match outcomes at SportsFP. Explore football, basketball, MLB!{% endif %}">
+    <meta name="keywords" content="{% if match_slug and matches %}{{ matches.0.home_team_name }}, {{ matches.0.away_team_name }}, {{ sport_filter|default:'sports' }} predictions{% elif sport_filter %}{{ sport_filter }} predictions, Premier League, NBA, MLB{% else %}sports predictions, football, NBA, MLB, SportsFP{% endif %}">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="SportsFP">
+
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="{% block og_title %}{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP{% else %}SportsFP: Predict & Vote{% endif %}{% endblock %}">
+    <meta property="og:description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions at SportsFP!{% else %}Join fans to predict football, basketball, MLB outcomes at SportsFP!{% endif %}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{% if match_slug and matches %}{% url 'landing' sport=sport_filter match_slug=match_slug %}{% else %}{{ request.build_absolute_uri }}{% endif %}">
+    <meta property="og:image" content="{% static 'images/SportsFP-logo.jpg' %}">
+    <meta property="og:site_name" content="SportsFP"> <!-- Adds site branding -->
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SportsFP"> <!-- Update with your handle -->
+    <meta name="twitter:title" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} | SportsFP{% elif sport_filter %}{{ sport_filter }} Match Predictions | SportsFP{% else %}Sports Predictions | SportsFP{% endif %}">
+    <meta name="twitter:description" content="{% if match_slug and matches %}Like {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} predictions at SportsFP!{% elif sport_filter %}Predict {{ sport_filter }} outcomes like Premier League, NBA, MLB at SportsFP!{% else %}Predict sports outcomes at SportsFP. Vote on football, NBA, MLB!{% endif %}">
+    <meta name="twitter:image" content="{% static 'images/SportsFP-logo.jpg' %}">
+
+    <!-- Canonical & International -->
+    <link rel="canonical" href="{% if match_slug and matches %}{% url 'landing' sport=sport_filter match_slug=match_slug %}{% elif sport_filter %}{% if request.build_absolute_uri|slice:'-1' == '/' %}{{ request.build_absolute_uri|slice:':-1' }}{% else %}{{ request.build_absolute_uri }}{% endif %}{% else %}{{ request.build_absolute_uri }}{% endif %}">
+    <link rel="alternate" hreflang="en" href="{{ request.build_absolute_uri }}">
+    <link rel="alternate" hreflang="x-default" href="{{ request.build_absolute_uri }}">
+
+    <!-- Schema Markup -->
+    {% if match_slug and matches %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SportsEvent",
+        "name": "{{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }}",
+        "startDate": "{{ matches.0.match_day_time|date:'c' }}",
+        "location": {
+            "@type": "Place",
+            "name": "{{ matches.0.venue|default:'Unknown Venue' }}"
+        },
+        "description": "Like and predict {{ matches.0.home_team_name }} vs {{ matches.0.away_team_name }} at SportsFP. Join fans voting!",
+        "url": "{% url 'landing' sport=sport_filter match_slug=match_slug %}"
+    }
+    </script>
+    {% elif sport_filter %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "{{ sport_filter }} Match Predictions",
+        "description": "Predict {{ sport_filter }} outcomes like Premier League, NBA, MLB at SportsFP!",
+        "url": "{{ request.build_absolute_uri }}"
+    }
+    </script>
+    {% else %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "SportsFP",
+        "description": "Predict and vote on sports outcomes. Explore football, NBA, MLB at SportsFP!",
+        "url": "{{ request.build_absolute_uri }}"
+    }
+    </script>
+    {% endif %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "url": "{{ request.build_absolute_uri }}",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "{{ request.build_absolute_uri }}?sport_filter={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🏆 sportsfp </div>
+                <div class="auth-section">
+                    {% if user.is_authenticated %}
+                        <span>Hello, {{ user.username }}!</span>
+                    {% else %}
+                        <a href="{% url 'login' %}">Login</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <div class="nav-tabs">
+                <a href="{% url 'about' %}" class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">About</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <!-- Filter Toggle Button -->
+    <button id="filter-toggle">☰</button>
+
+    <!-- Sidebar for Filters -->
+    <div id="filter-sidebar" class="filter-sidebar">
+        <button class="sidebar-close" id="sidebar-close">&times;</button>
+        
+        <!-- Sidebar Auth Section -->
+        <div class="sidebar-auth">
+            {% if user.is_authenticated %}
+                <form method="POST" action="{% url 'logout' %}" style="display: inline;">
+                    {% csrf_token %}
+                    <button type="submit" class="sidebar-logout">Logout</button>
+                </form>
+            {% endif %}
+        </div>
+
+        <div class="mobile-filters">
+            <div class="filter-section">
+                <div class="filter-header">Sport</div>
+                <div class="filter-links">
+                    {% if sports %}
+                        {% for sport in sports %}
+                            <a href="{% url 'landing' %}?sport_filter={{ sport.sport_name }}">{{ sport.sport_name }}</a>
+                        {% endfor %}
+                    {% endif %}
+                    <a href="{% url 'landing' %}?sport_filter=Football">Football</a>
+                    <a href="{% url 'landing' %}?sport_filter=Basketball">Basketball</a>
+                    <a href="{% url 'landing' %}?sport_filter=Racing">Racing</a>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">League</div>
+                <div class="filter-links">
+                    {% if leagues %}
+                        {% for league in leagues %}
+                            <a href="{% url 'landing' %}?league_filter={{ league.league_name }}">{{ league.league_name }}</a>
+                        {% endfor %}
+                    {% endif %}
+                    <a href="{% url 'landing' %}?league_filter=English%20Premier%20League">English Premier League</a>
+                    <a href="{% url 'landing' %}?league_filter=LaLiga">LaLiga</a>
+                    <a href="{% url 'landing' %}?league_filter=Bundesliga">Bundesliga</a>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">Country</div>
+                <div class="filter-links">
+                    {% if countries %}
+                        {% for country in countries %}
+                            <a href="{% url 'landing' %}?country_filter={{ country.country_name }}">{{ country.country_name }}</a>
+                        {% endfor %}
+                    {% endif %}
+                    <a href="{% url 'landing' %}?country_filter=England">England</a>
+                    <a href="{% url 'landing' %}?country_filter=Spain">Spain</a>
+                    <a href="{% url 'landing' %}?country_filter=Germany">Germany</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay for Sidebar -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <div class="container">
+        {% block content %}
+            <!-- Default Landing Content - No Inline Filters -->
+            <section class="matches-section">
+                <h2>Upcoming Matches & Predictions</h2>
+                <div class="matches">
+                    {% if page_obj.object_list %}
+                        {% for match in page_obj.object_list %}
+                            <div class="match-card">
+                                <h1 class="match-title">{{ match.home_team_name }} vs {{ match.away_team_name }}</h1>
+                                <!-- <p class="match-time"><time datetime="{{ match.match_day_time }}">{{ match.match_day_time }}</time></p> -->
+                                <!-- <p class="match-time"><time datetime="{{ match.match_day_time }}">Time: {{ match.match_day_time_local }} ({{ user_timezone }})</time></p> -->
+                                 <p>{{ match.league_name }}</p>
+                                 <p class="match-time"><time datetime="{{ match.match_day_time }}">Time: {{ match.match_day_time_local }}</time></p>
+                                <div class="predictions">
+                                    {% if predictions %}
+                                        {% for p in predictions %}
+                                            <button class="like-button {% if user.is_authenticated and user_likes|getitem:match.id == p.id %}liked{% endif %}"
+                                                    data-match-id="{{ match.id }}"
+                                                    data-prediction-id="{{ p.id }}"
+                                                    data-user-id="{% if user.is_authenticated %}{{ user.id }}{% else %}0{% endif %}">
+                                                {{ p.prediction_name }} ({{ likes_count|getitem:match.id|getitem:p.id }})
+                                            </button>
+                                        {% endfor %}
+                                    {% endif %}
+                                </div>
+                            </div>
+                        {% endfor %}
+                    {% else %}
+                        <p>No matches available.</p>
+                    {% endif %}
+                </div>
+            </section>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <span class="step-links">
+                    {% if page_obj.has_previous %}
+                        <a href="?page=1">&laquo; first</a>
+                        <a href="?page={{ page_obj.previous_page_number }}">previous</a>
+                    {% endif %}
+                    <span class="current">
+                        Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}.
+                    </span>
+                    {% if page_obj.has_next %}
+                        <a href="?page={{ page_obj.next_page_number }}">next</a>
+                        <a href="?page={{ page_obj.paginator.num_pages }}">last &raquo;</a>
+                    {% endif %}
+                </span>
+            </div>
+        {% endblock %}
+    </div>
+
+    {% block analytics_content %}
+        <!-- Analytics Page Content - Override in analytics template -->
+    {% endblock %}
+
+    <!-- <script src="{% static 'js/main.js' %}"></script> -->
+     <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Sidebar Toggle Functionality
+            const filterToggle = document.getElementById('filter-toggle');
+            const sidebar = document.getElementById('filter-sidebar');
+            const sidebarClose = document.getElementById('sidebar-close');
+            const overlay = document.getElementById('sidebar-overlay');
+
+            function openSidebar() {
+                sidebar.classList.add('open');
+                overlay.classList.add('open');
+                document.body.classList.add('sidebar-open');
+            }
+
+            function closeSidebar() {
+                sidebar.classList.remove('open');
+                overlay.classList.remove('open');
+                document.body.classList.remove('sidebar-open');
+            }
+
+            if (filterToggle) {
+                filterToggle.addEventListener('click', openSidebar);
+            }
+
+            if (sidebarClose) {
+                sidebarClose.addEventListener('click', closeSidebar);
+            }
+
+            if (overlay) {
+                overlay.addEventListener('click', closeSidebar);
+            }
+
+            // Dropdown Toggle for Filters
+            document.querySelectorAll('.filter-header').forEach(header => {
+                header.addEventListener('click', function() {
+                    const section = this.parentElement;
+                    section.classList.toggle('expanded');
+                });
+            });
+
+            // Like Button Functionality
+            document.querySelectorAll('.like-button').forEach(button => {
+                button.addEventListener('click', function() {
+                    const matchId = this.dataset.matchId;
+                    const predictionId = this.dataset.predictionId;
+                    const userId = this.dataset.userId;
+
+                    if (userId === '0') {
+                        alert('Please log in to like a prediction.');
+                        return;
+                    }
+
+                    this.disabled = true;
+                    this.classList.add('loading');
+
+                    fetch(`/like/${matchId}/${predictionId}/`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'X-CSRFToken': '{{ csrf_token }}'
+                        }
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        this.disabled = false;
+                        this.classList.remove('loading');
+                        if (data.success) {
+                            const counts = data.likes_count || {};
+                            document.querySelectorAll(`[data-match-id="${matchId}"]`).forEach(btn => {
+                                const predId = btn.dataset.predictionId;
+                                const text = btn.textContent.split(' (')[0];
+                                btn.textContent = `${text} (${counts[predId] || 0})`;
+                                btn.classList.remove('liked');
+                                if ((data.action === 'liked' || data.action === 'switched') && predId == predictionId) {
+                                    btn.classList.add('liked');
+                                }
+                            });
+                            alert(`Prediction ${data.action}!`);
+                        } else {
+                            alert(`${data.action}`);
+                        }
+                    })
+                    .catch(error => {
+                        this.disabled = false;
+                        this.classList.remove('loading');
+                        console.error('Error:', error);
+                        alert('Error: Failed to connect to server.');
+                    });
+                });
+            });
+
+
+            // Simple chart placeholder animation (for analytics)
+            const charts = document.querySelectorAll('.chart-placeholder');
+            charts.forEach(chart => {
+                chart.addEventListener('click', () => {
+                    chart.textContent = 'Chart loading...';
+                    setTimeout(() => {
+                        chart.textContent = 'Interactive Chart Here (e.g., Chart.js)';
+                    }, 1000);
+                });
+            });
+        });
+     </script>
+</body>
+</html>

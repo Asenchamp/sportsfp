@@ -1,0 +1,1652 @@
+[
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "27.09. 14:30"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Brighton",
+        "match_day_time": "27.09. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Liverpool",
+        "match_day_time": "27.09. 17:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "27.09. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Burnley",
+        "match_day_time": "27.09. 17:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Sunderland",
+        "match_day_time": "27.09. 19:30"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Wolves",
+        "match_day_time": "27.09. 22:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Fulham",
+        "match_day_time": "28.09. 16:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Arsenal",
+        "match_day_time": "28.09. 18:30"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "West Ham",
+        "match_day_time": "29.09. 22:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Fulham",
+        "match_day_time": "03.10. 22:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Tottenham",
+        "match_day_time": "04.10. 14:30"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "West Ham",
+        "match_day_time": "04.10. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Sunderland",
+        "match_day_time": "04.10. 17:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Liverpool",
+        "match_day_time": "04.10. 19:30"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Burnley",
+        "match_day_time": "05.10. 16:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "05.10. 16:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Nottingham",
+        "match_day_time": "05.10. 16:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Brighton",
+        "match_day_time": "05.10. 16:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Manchester City",
+        "match_day_time": "05.10. 18:30"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Chelsea",
+        "match_day_time": "18.10. 14:30"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Newcastle",
+        "match_day_time": "18.10. 17:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Leeds",
+        "match_day_time": "18.10. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "18.10. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Everton",
+        "match_day_time": "18.10. 17:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Wolves",
+        "match_day_time": "18.10. 17:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Arsenal",
+        "match_day_time": "18.10. 19:30"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "19.10. 16:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "19.10. 18:30"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Brentford",
+        "match_day_time": "20.10. 22:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "West Ham",
+        "match_day_time": "24.10. 22:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Sunderland",
+        "match_day_time": "25.10. 17:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Fulham",
+        "match_day_time": "25.10. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Brighton",
+        "match_day_time": "25.10. 19:30"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Liverpool",
+        "match_day_time": "25.10. 22:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "26.10. 17:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Manchester City",
+        "match_day_time": "26.10. 17:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Nottingham",
+        "match_day_time": "26.10. 17:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Burnley",
+        "match_day_time": "26.10. 17:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Tottenham",
+        "match_day_time": "26.10. 19:30"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Leeds",
+        "match_day_time": "01.11. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Arsenal",
+        "match_day_time": "01.11. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Brentford",
+        "match_day_time": "01.11. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Wolves",
+        "match_day_time": "01.11. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "01.11. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Chelsea",
+        "match_day_time": "01.11. 20:30"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "01.11. 23:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Newcastle",
+        "match_day_time": "02.11. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "02.11. 19:30"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Everton",
+        "match_day_time": "03.11. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "08.11. 15:30"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Fulham",
+        "match_day_time": "08.11. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Burnley",
+        "match_day_time": "08.11. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Arsenal",
+        "match_day_time": "08.11. 20:30"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Wolves",
+        "match_day_time": "08.11. 23:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "09.11. 17:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Newcastle",
+        "match_day_time": "09.11. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Brighton",
+        "match_day_time": "09.11. 17:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Leeds",
+        "match_day_time": "09.11. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Liverpool",
+        "match_day_time": "09.11. 19:30"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Chelsea",
+        "match_day_time": "22.11. 15:30"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "West Ham",
+        "match_day_time": "22.11. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Brentford",
+        "match_day_time": "22.11. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Sunderland",
+        "match_day_time": "22.11. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Nottingham",
+        "match_day_time": "22.11. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "22.11. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Manchester City",
+        "match_day_time": "22.11. 20:30"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "23.11. 17:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Tottenham",
+        "match_day_time": "23.11. 19:30"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Everton",
+        "match_day_time": "24.11. 23:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Burnley",
+        "match_day_time": "29.11. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Leeds",
+        "match_day_time": "29.11. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "29.11. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Newcastle",
+        "match_day_time": "29.11. 20:30"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Fulham",
+        "match_day_time": "29.11. 23:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "30.11. 15:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Wolves",
+        "match_day_time": "30.11. 17:05"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Brighton",
+        "match_day_time": "30.11. 17:05"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Liverpool",
+        "match_day_time": "30.11. 17:05"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Arsenal",
+        "match_day_time": "30.11. 19:30"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Brentford",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Everton",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Manchester City",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Chelsea",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Sunderland",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "West Ham",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Tottenham",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Nottingham",
+        "match_day_time": "03.12. 23:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Arsenal",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Chelsea",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "West Ham",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Nottingham",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Liverpool",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Sunderland",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Burnley",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Brentford",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "06.12. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Wolves",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Leeds",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Fulham",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Everton",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Manchester City",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Brighton",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Tottenham",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Newcastle",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "13.12. 18:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Burnley",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Sunderland",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Arsenal",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Nottingham",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "West Ham",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Chelsea",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Liverpool",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Brentford",
+        "match_day_time": "20.12. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Brighton",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Everton",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Tottenham",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Wolves",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Newcastle",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Manchester City",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Leeds",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Fulham",
+        "match_day_time": "27.12. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Tottenham",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Newcastle",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Fulham",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Leeds",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Wolves",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Everton",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Manchester City",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Brighton",
+        "match_day_time": "30.12. 23:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Nottingham",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Arsenal",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Burnley",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Brentford",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Liverpool",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Chelsea",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Sunderland",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "West Ham",
+        "match_day_time": "03.01. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Liverpool",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Tottenham",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Sunderland",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Wolves",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Chelsea",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Brighton",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Leeds",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Nottingham",
+        "match_day_time": "07.01. 23:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Everton",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Brentford",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Fulham",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Burnley",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Manchester City",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Arsenal",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "West Ham",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Newcastle",
+        "match_day_time": "17.01. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Liverpool",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Nottingham",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Tottenham",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Chelsea",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Leeds",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Brighton",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Wolves",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Sunderland",
+        "match_day_time": "24.01. 18:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Brentford",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Everton",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "West Ham",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Arsenal",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Newcastle",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Fulham",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Burnley",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Manchester City",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "31.01. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Sunderland",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "West Ham",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Everton",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Nottingham",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Manchester City",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Tottenham",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Brentford",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Chelsea",
+        "match_day_time": "07.02. 18:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Brighton",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Arsenal",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Leeds",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Burnley",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Fulham",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Wolves",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Liverpool",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Newcastle",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "11.02. 23:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Leeds",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Brighton",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Burnley",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Wolves",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Newcastle",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Liverpool",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Fulham",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Arsenal",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "21.02. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Chelsea",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Sunderland",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Nottingham",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Brentford",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Tottenham",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Manchester City",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "West Ham",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Everton",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "28.02. 18:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Chelsea",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Brentford",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Arsenal",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Burnley",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "West Ham",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Sunderland",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Nottingham",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Liverpool",
+        "match_day_time": "04.03. 23:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Everton",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Wolves",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Newcastle",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Leeds",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Tottenham",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Fulham",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Brighton",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Manchester City",
+        "match_day_time": "14.03. 18:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "West Ham",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Liverpool",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Chelsea",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Burnley",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Brentford",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Sunderland",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Nottingham",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Arsenal",
+        "match_day_time": "21.03. 18:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Everton",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Brighton",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Manchester City",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Newcastle",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Fulham",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Leeds",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Tottenham",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Wolves",
+        "match_day_time": "11.04. 17:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Sunderland",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Fulham",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "West Ham",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Liverpool",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Wolves",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Arsenal",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Burnley",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Brighton",
+        "match_day_time": "18.04. 17:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Newcastle",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Leeds",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Chelsea",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Manchester City",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Brentford",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Nottingham",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Everton",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Tottenham",
+        "match_day_time": "25.04. 17:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Fulham",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Tottenham",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "West Ham",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Nottingham",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Manchester City",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Burnley",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Liverpool",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "Brighton",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Sunderland",
+        "match_day_time": "02.05. 17:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Wolves",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Everton",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Chelsea",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Brentford",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Newcastle",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Leeds",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Arsenal",
+        "match_day_time": "09.05. 17:00"
+    },
+    {
+        "home_team_name": "Arsenal",
+        "away_team_name": "Burnley",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Aston Villa",
+        "away_team_name": "Liverpool",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Bournemouth",
+        "away_team_name": "Manchester City",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Brentford",
+        "away_team_name": "Crystal Palace",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Chelsea",
+        "away_team_name": "Tottenham",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Everton",
+        "away_team_name": "Sunderland",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Leeds",
+        "away_team_name": "Brighton",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Manchester Utd",
+        "away_team_name": "Nottingham",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Newcastle",
+        "away_team_name": "West Ham",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Wolves",
+        "away_team_name": "Fulham",
+        "match_day_time": "17.05. 17:00"
+    },
+    {
+        "home_team_name": "Brighton",
+        "away_team_name": "Manchester Utd",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Burnley",
+        "away_team_name": "Wolves",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Crystal Palace",
+        "away_team_name": "Arsenal",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Fulham",
+        "away_team_name": "Newcastle",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Liverpool",
+        "away_team_name": "Brentford",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Manchester City",
+        "away_team_name": "Aston Villa",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Nottingham",
+        "away_team_name": "Bournemouth",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Sunderland",
+        "away_team_name": "Chelsea",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "Tottenham",
+        "away_team_name": "Everton",
+        "match_day_time": "24.05. 18:00"
+    },
+    {
+        "home_team_name": "West Ham",
+        "away_team_name": "Leeds",
+        "match_day_time": "24.05. 18:00"
+    }
+]

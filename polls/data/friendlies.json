@@ -1,0 +1,127 @@
+[
+    {
+        "home_team_name": "Japan",
+        "away_team_name": "Paraguay",
+        "match_day_time": "10.10. 13:20"
+    },
+    {
+        "home_team_name": "South Korea",
+        "away_team_name": "Brazil",
+        "match_day_time": "10.10. 14:00"
+    },
+    {
+        "home_team_name": "Uruguay",
+        "away_team_name": "Dominican Republic",
+        "match_day_time": "10.10. 15:45"
+    },
+    {
+        "home_team_name": "Jordan",
+        "away_team_name": "Bolivia",
+        "match_day_time": "10.10. 19:00"
+    },
+    {
+        "home_team_name": "Russia",
+        "away_team_name": "Iran",
+        "match_day_time": "10.10. 20:00"
+    },
+    {
+        "home_team_name": "Chile",
+        "away_team_name": "Peru",
+        "match_day_time": "11.10. 02:00"
+    },
+    {
+        "home_team_name": "Canada",
+        "away_team_name": "Australia",
+        "match_day_time": "11.10. 02:30"
+    },
+    {
+        "home_team_name": "Argentina",
+        "away_team_name": "Venezuela",
+        "match_day_time": "11.10. 03:00"
+    },
+    {
+        "home_team_name": "USA",
+        "away_team_name": "Ecuador",
+        "match_day_time": "11.10. 03:30"
+    },
+    {
+        "home_team_name": "Grenada",
+        "away_team_name": "Cuba",
+        "match_day_time": "12.10. 02:30"
+    },
+    {
+        "home_team_name": "Mexico",
+        "away_team_name": "Colombia",
+        "match_day_time": "12.10. 04:00"
+    },
+    {
+        "home_team_name": "Malta",
+        "away_team_name": "Bosnia and Herzegovina",
+        "match_day_time": "12.10. 20:00"
+    },
+    {
+        "home_team_name": "Uzbekistan",
+        "away_team_name": "Uruguay",
+        "match_day_time": "13.10. 15:45"
+    },
+    {
+        "home_team_name": "Montenegro",
+        "away_team_name": "Liechtenstein",
+        "match_day_time": "13.10. 19:00"
+    },
+    {
+        "home_team_name": "Puerto Rico",
+        "away_team_name": "Argentina",
+        "match_day_time": "14.10. 02:00"
+    },
+    {
+        "home_team_name": "Japan",
+        "away_team_name": "Brazil",
+        "match_day_time": "14.10. 13:30"
+    },
+    {
+        "home_team_name": "South Korea",
+        "away_team_name": "Paraguay",
+        "match_day_time": "14.10. 14:00"
+    },
+    {
+        "home_team_name": "Venezuela",
+        "away_team_name": "Belize",
+        "match_day_time": "14.10. TBD"
+    },
+    {
+        "home_team_name": "Iran",
+        "away_team_name": "Tanzania",
+        "match_day_time": "14.10. TBD"
+    },
+    {
+        "home_team_name": "Norway",
+        "away_team_name": "New Zealand",
+        "match_day_time": "14.10. 19:00"
+    },
+    {
+        "home_team_name": "Russia",
+        "away_team_name": "Bolivia",
+        "match_day_time": "14.10. 20:00"
+    },
+    {
+        "home_team_name": "Albania",
+        "away_team_name": "Jordan",
+        "match_day_time": "14.10. 20:00"
+    },
+    {
+        "home_team_name": "Colombia",
+        "away_team_name": "Canada",
+        "match_day_time": "15.10. 03:00"
+    },
+    {
+        "home_team_name": "USA",
+        "away_team_name": "Australia",
+        "match_day_time": "15.10. 04:00"
+    },
+    {
+        "home_team_name": "Mexico",
+        "away_team_name": "Ecuador",
+        "match_day_time": "15.10. 05:30"
+    }
+]

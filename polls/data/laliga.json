@@ -1,0 +1,1547 @@
+[
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Levante",
+        "match_day_time": "27.09. 15:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "27.09. 17:15"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Alaves",
+        "match_day_time": "27.09. 19:30"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "27.09. 22:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Sevilla",
+        "match_day_time": "28.09. 15:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "28.09. 17:15"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "28.09. 19:30"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Osasuna",
+        "match_day_time": "28.09. 22:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "29.09. 22:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Getafe",
+        "match_day_time": "03.10. 22:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Levante",
+        "match_day_time": "04.10. 15:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Valencia",
+        "match_day_time": "04.10. 17:15"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Mallorca",
+        "match_day_time": "04.10. 19:30"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Villarreal",
+        "match_day_time": "04.10. 22:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Elche",
+        "match_day_time": "05.10. 15:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Barcelona",
+        "match_day_time": "05.10. 17:15"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Betis",
+        "match_day_time": "05.10. 19:30"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "05.10. 19:30"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "05.10. 22:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Espanyol",
+        "match_day_time": "17.10. 22:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Mallorca",
+        "match_day_time": "18.10. 15:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Girona",
+        "match_day_time": "18.10. 17:15"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Betis",
+        "match_day_time": "18.10. 19:30"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Osasuna",
+        "match_day_time": "18.10. 22:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "19.10. 15:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "19.10. 17:15"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "19.10. 19:30"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "19.10. 22:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Valencia",
+        "match_day_time": "20.10. 22:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Sevilla",
+        "match_day_time": "24.10. 22:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "25.10. 15:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Elche",
+        "match_day_time": "25.10. 17:15"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Getafe",
+        "match_day_time": "25.10. 19:30"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Villarreal",
+        "match_day_time": "25.10. 22:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Levante",
+        "match_day_time": "26.10. 16:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Barcelona",
+        "match_day_time": "26.10. 18:15"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "26.10. 20:30"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Alaves",
+        "match_day_time": "26.10. 23:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "27.10. 23:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Espanyol",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Sevilla",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Elche",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Mallorca",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Girona",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Osasuna",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Valencia",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "02.11. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Levante",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Barcelona",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Villarreal",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Alaves",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Getafe",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Osasuna",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Betis",
+        "match_day_time": "09.11. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Girona",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Sevilla",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Levante",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Mallorca",
+        "match_day_time": "23.11. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Alaves",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Espanyol",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Elche",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Osasuna",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Valencia",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Villarreal",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Betis",
+        "match_day_time": "30.11. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Barcelona",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Girona",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Levante",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Mallorca",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Sevilla",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Getafe",
+        "match_day_time": "07.12. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Valencia",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Osasuna",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Espanyol",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Villarreal",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Elche",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Betis",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Girona",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "14.12. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Espanyol",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Getafe",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Alaves",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Sevilla",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Mallorca",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Barcelona",
+        "match_day_time": "21.12. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Valencia",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Villarreal",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Barcelona",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Girona",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Getafe",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Betis",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Levante",
+        "match_day_time": "04.01. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Osasuna",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Espanyol",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Betis",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Mallorca",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Elche",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Alaves",
+        "match_day_time": "11.01. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Alaves",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Villarreal",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Sevilla",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Girona",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Valencia",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Levante",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Barcelona",
+        "match_day_time": "18.01. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Betis",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Mallorca",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Getafe",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Elche",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Osasuna",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Espanyol",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "25.01. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Valencia",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Barcelona",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Alaves",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Sevilla",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Villarreal",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Girona",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "01.02. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Getafe",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Levante",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Betis",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Mallorca",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Osasuna",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Elche",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Girona",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Espanyol",
+        "match_day_time": "08.02. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Osasuna",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Villarreal",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Barcelona",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Valencia",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Betis",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Alaves",
+        "match_day_time": "15.02. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Girona",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Elche",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Espanyol",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Levante",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Mallorca",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Sevilla",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Valencia",
+        "match_day_time": "22.02. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Villarreal",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Sevilla",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Espanyol",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Alaves",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Getafe",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Osasuna",
+        "match_day_time": "01.03. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Barcelona",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Betis",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Girona",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Mallorca",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Alaves",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Elche",
+        "match_day_time": "08.03. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Villarreal",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Getafe",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Sevilla",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Espanyol",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Valencia",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Levante",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Elche",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Osasuna",
+        "match_day_time": "15.03. 20:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Betis",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Alaves",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Mallorca",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Getafe",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Girona",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Valencia",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "22.03. 20:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Osasuna",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Barcelona",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Espanyol",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Villarreal",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Sevilla",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Elche",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Levante",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "05.04. 19:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Villarreal",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Espanyol",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Valencia",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Getafe",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Betis",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Girona",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Alaves",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "12.04. 19:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Mallorca",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Levante",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Barcelona",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Sevilla",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Elche",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Girona",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "19.04. 19:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Osasuna",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Betis",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Sevilla",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Valencia",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Villarreal",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Espanyol",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "Alaves",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Getafe",
+        "match_day_time": "22.04. 19:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Elche",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Mallorca",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Barcelona",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Levante",
+        "match_day_time": "03.05. 19:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Valencia",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Alaves",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Osasuna",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Mallorca",
+        "away_team_name": "Villarreal",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Getafe",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Girona",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Betis",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Espanyol",
+        "match_day_time": "10.05. 19:00"
+    },
+    {
+        "home_team_name": "Alaves",
+        "away_team_name": "Barcelona",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Betis",
+        "away_team_name": "Elche",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Celta Vigo",
+        "away_team_name": "Levante",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Espanyol",
+        "away_team_name": "Ath Bilbao",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Getafe",
+        "away_team_name": "Mallorca",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Girona",
+        "away_team_name": "Real Sociedad",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Atl. Madrid",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Real Madrid",
+        "away_team_name": "R. Oviedo",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Valencia",
+        "away_team_name": "Rayo Vallecano",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Villarreal",
+        "away_team_name": "Sevilla",
+        "match_day_time": "13.05. 19:00"
+    },
+    {
+        "home_team_name": "Ath Bilbao",
+        "away_team_name": "Celta Vigo",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Atl. Madrid",
+        "away_team_name": "Girona",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Barcelona",
+        "away_team_name": "Betis",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Elche",
+        "away_team_name": "Getafe",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Levante",
+        "away_team_name": "Mallorca",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Osasuna",
+        "away_team_name": "Espanyol",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "R. Oviedo",
+        "away_team_name": "Alaves",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Rayo Vallecano",
+        "away_team_name": "Villarreal",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Real Sociedad",
+        "away_team_name": "Valencia",
+        "match_day_time": "17.05. 19:00"
+    },
+    {
+        "home_team_name": "Sevilla",
+        "away_team_name": "Real Madrid",
+        "match_day_time": "17.05. 19:00"
+    }
+]
